@@ -1,4 +1,4 @@
-# Wiki Home Page: Euan McGinness ID: 22209029
+#Euan McGinness ID: 22209029
 Welcome to my project, see my applications and work below!
 
 ## Course: Computing & Web Development
