@@ -35,5 +35,8 @@ You can also see that the BMI is displayed to the user A YELLOW FONT, this font 
 
 There are some features that I would change on this application for next time:
 1) Allow for an SMS to be sent to the user, containing the following; Name, BMI, Height, Weight, Their BMI rating.
-2) I would allow for th
+2) I would allow the system to round up the BMI to the closest whole number.
+3) I think that the application should have Links and menus that ask the user if they wish to have any information, rather then just printing it.
+4) The application should automatically reset and straight away allow the user to enter another BMI
+5) Once the BMI has been calculated, the data should be put into a variable email template, and then an automated email can be sent to the user or admin with the details and BMI Calculation with links to online guidance and healthcare advice.
 
