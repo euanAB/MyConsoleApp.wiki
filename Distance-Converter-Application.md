@@ -29,6 +29,7 @@ Here you can see the application work through and logic.
 ## Work and folders
 <img width="998" alt="image" src="https://user-images.githubusercontent.com/114670402/222998698-170d0122-3c49-42fe-af95-b5fb4ab887f5.png">
 
+
 <img width="576" alt="image" src="https://user-images.githubusercontent.com/114670402/222999374-263b75d0-2b20-445e-8d87-bc711ccc5c2c.png">
 
 Here you can see a working screenshot of my application. 
@@ -39,6 +40,28 @@ The above screenshot shows us the following:
 - Entering an invalid number
 - Entering an invalid menu option
 
+
+The application has gone through the following testing:
+
+Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
+-- | -- | -- | -- | -- | --
+01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Works with no issues |  
+02 | Feet to Miles | feet = 10560 | 2.0 | 2 |  Works with no issues |
+03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69  | Works with no issues |
+04 | Metres to Miles | metres = 3218.69 | 2.0 | 2  | Works with no issues |
+05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56 |  Works with no issues |
+06 | Feet to Metres | feet = 6.56168 | 2.0 |  2 | Works with no issues |
+
+<br class="Apple-interchange-newline">
+Testing has been duplicated to ensure fair testing.
+
+# Improvements and Future Developments
+
+1) For the future I wish the allow the use to send the conversion to a user via SMS. this can be done via ClickSend https://developers.clicksend.com.
+2) I wish to fix the bug that on the outputs prints the converted and conversion unit measurement as the same.
+3) I want to create a web front end for this application that allows it to be used and embedded on a website online, self hosted.
+4) A limitation at the moment is that the application dosnt allow for more conversions such as cm's and mm's.
+5) For the future I want to allow for the use to print the outputs on a PDF Templated format automatically once the result has been generated.
 
 
 
