@@ -49,8 +49,8 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 04 | Healthy max | height = 154.9, weight = 59.1 | BMI = 24 | 24 | No Issues found
 05 | Overweight min | height = 157.4, weight = 63.6 | BMI = 25 | 25 | No Issues found
 06 | Overweight max | height = 157.4, weight = 72.7 | BMI = 29 | 29 | No Issues found
-05 | Obese min | height = 152.4, weight = 70.5 | BMI = 30 | 30 | No Issues found
-06 | Obese max | height = 152.4, weight = 79.5 | BMI = 34 | 34 | No Issues found
+07 | Obese min | height = 152.4, weight = 70.5 | BMI = 30 | 30 | No Issues found
+08 | Obese max | height = 152.4, weight = 79.5 | BMI = 34 | 34 | No Issues found
 
 
 ## Future Development: 
