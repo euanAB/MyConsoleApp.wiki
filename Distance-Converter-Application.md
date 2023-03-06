@@ -25,7 +25,6 @@ All of the features work and have been tested, it followed through as below:
 Here you can see the application work through and logic. 
 
 
-
 ## Work and folders
 <img width="998" alt="image" src="https://user-images.githubusercontent.com/114670402/222998698-170d0122-3c49-42fe-af95-b5fb4ab887f5.png">
 
